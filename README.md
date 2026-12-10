@@ -7,6 +7,8 @@ Gestionnaire de fichiers multi-volets pour Linux, dans l'esprit de Q-Dir (Window
 
 ![Capture d'écran de PyQuad](screenshot.png)
 
+![Capture d'écran de PyQuad](screenshot2.png)
+
 ## Points forts
 
 - 1 à 4 volets indépendants, avec onglets dans chaque volet
