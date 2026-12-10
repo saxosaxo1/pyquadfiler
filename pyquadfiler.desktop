@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=pyquadfiler
+GenericName=Gestionnaire de fichiers
+Comment=Gestionnaire de fichiers multi-volets
+Exec="/home/pi/data/python/pyQuad/NuitkaPyQuadFiler/PyQuadFiler" %F
+Icon=/home/pi/data/python/pyQuad/NuitkaPyQuadFiler/pyquadfiler.svg
+Terminal=false
+Categories=Utility;FileTools;FileManager;
+StartupWMClass=pyquadfiler
